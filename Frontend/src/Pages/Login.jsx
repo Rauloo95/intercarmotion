@@ -27,7 +27,7 @@ function Login() {
             login(data.token, { email })
 
             //navegamos a favoritos de momento
-            navigate("/favourites");
+            navigate("/home");
 
 
 

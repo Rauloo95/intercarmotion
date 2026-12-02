@@ -13,7 +13,7 @@ function NavBar() {
 
     const handleLogout = () => {
         logout();
-        navigate("/login");
+        navigate("/landing");
     };
 
     return (

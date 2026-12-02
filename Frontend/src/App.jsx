@@ -9,7 +9,8 @@ import Login from './Pages/Login.jsx'
 import Register from './Pages/Register.jsx'
 import Favourites from './Pages/Favourites.jsx'
 import { AuthProvider } from './Context/AuthContext.jsx'
-import { ProtectedRoute } from "./Components/ProtecTedRoute.jsx"
+import ProtectedRoute from "./Components/ProtecTedRoute.jsx"
+import Landing from "./Pages/Landing.jsx"
 
 function App() {
   console.log(python_api)
@@ -31,11 +32,13 @@ function App() {
 
           <Routes>
 
-            <Route path="/" element={<Home />} />
+            <Route path="/" element={<Landing />} />
             <Route path="/Login" element={<Login />} />
             <Route path="/Register" element={<Register />} />
+            <Route path="/home" element={<Home />} />
             <Route path="/Favourites" element={<ProtectedRoute>
               <Favourites />
+              <Home />
             </ProtectedRoute>
             } />
 
