@@ -31,3 +31,27 @@ export async function loginRequest(email, password) {
 
 }
 
+
+export async function registerRequest(name, surname, email, password) {
+    //lanzamos peticino http a la ruta del endpoint de register
+    const response = await fetch(`${java_api}/auth/register`, {
+        method: "POST",
+        headers: {
+            'Content-Type': "application/json",
+
+        },
+        body: JSON.stringify({ name, surname, email, password })
+    });
+
+    //comprobacino de la respuesta
+    if (!response.ok) {
+        throw new Error("No ha sido posible el registro");
+
+    }
+
+    //si todo ok parseamos la respuesta
+    const data = await response.json();
+    return data;
+
+}
+
