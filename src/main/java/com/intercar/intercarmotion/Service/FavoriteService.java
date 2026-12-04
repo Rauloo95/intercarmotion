@@ -39,6 +39,7 @@ public class FavoriteService {
                     car.getSegment(),
                     car.getYearFrom(),
                     car.getYearTo(),
+                    car.getPrice(),
                     primaryUrl
             );
         }).toList();

@@ -7,6 +7,7 @@ public record CarSummaryDto(
         String segment,
         Integer yearFrom,
         Integer yearTo,
+        Double price,
         String primaryImageUrl
 ) {
 }

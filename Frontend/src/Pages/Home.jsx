@@ -44,7 +44,12 @@ function Home() {
                         <h2>{car.brandName},{car.name}</h2>
                         <p>{car.segment}</p>
                         <p>{car.yearFrom} - {car.yearTo}</p>
-                        {car.primaryImageUrl && <img src={car.primaryImageUrl} alt={car.name} className="w-full h-48 object-cover rounded mb-3" />}
+                        {car.primaryImageUrl && <img src={car.primaryImageUrl} alt={car.name} className="object-contain bg-gray-100" />}
+                        {car.price != null && (
+                            <p className="text-lg font-bold text-blue-600 mt-2">
+                                {Number(car.price).toLocaleString("es-ES")} €
+                            </p>
+                        )}
 
 
 

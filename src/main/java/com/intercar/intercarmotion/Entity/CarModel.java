@@ -28,6 +28,8 @@ public class CarModel {
 
     private Integer yearTo;
 
+    private Double price;
+
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "brand_id", nullable = false)
     private Brand brand;

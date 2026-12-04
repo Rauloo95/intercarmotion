@@ -48,6 +48,7 @@ public class CarController {
                     car.getSegment(),
                     car.getYearFrom(),
                     car.getYearTo(),
+                    car.getPrice(),
                     primaryUrl
             );
         }).toList();
